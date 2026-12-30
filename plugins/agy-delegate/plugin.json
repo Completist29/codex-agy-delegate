@@ -1,0 +1,19 @@
+{
+  "name": "agy-delegate",
+  "version": "0.2.1",
+  "description": "在 Windows 上咨询 AGY、检索获准文件并获取只读提案。Ask AGY for advice, search approved files and review suggested changes.",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "requires_local_executor": true,
+  "onboardingSkill": "./skills/agy-settings/SKILL.md",
+  "interface": {
+    "displayName": "AGY Delegate",
+    "shortDescription": "受限咨询与委派 · Scoped consultation and delegation",
+    "category": "Coding",
+    "defaultPrompt": [
+      "检查 AGY 设置 · Check AGY setup",
+      "请 AGY 比较公开方案 · Compare public designs with AGY",
+      "打开 AGY 设置 · Open AGY settings"
+    ]
+  }
+}

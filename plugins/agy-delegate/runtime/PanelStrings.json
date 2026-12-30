@@ -1,0 +1,246 @@
+{
+  "ConsultTitle": [
+    "Antigravity 咨询设置",
+    "Antigravity consultation settings"
+  ],
+  "Reset": [
+    "恢复默认 (_R)",
+    "Reset (_R)"
+  ],
+  "ResetName": [
+    "恢复默认",
+    "Reset"
+  ],
+  "Cancel": [
+    "取消",
+    "Cancel"
+  ],
+  "Save": [
+    "保存 (_S)",
+    "Save (_S)"
+  ],
+  "SaveName": [
+    "保存",
+    "Save"
+  ],
+  "ConsultNote": [
+    "设置仅应用于之后提交的新咨询任务。",
+    "Applies to new consultations only."
+  ],
+  "Consult": [
+    "咨询默认值",
+    "Consultation defaults"
+  ],
+  "ModelLabel": [
+    "模型 (_M)",
+    "Model (_M)"
+  ],
+  "ConsultModel": [
+    "咨询模型",
+    "Consultation model"
+  ],
+  "EffortLabel": [
+    "推理强度 (_E)",
+    "Reasoning effort (_E)"
+  ],
+  "ConsultEffort": [
+    "咨询推理强度",
+    "Consultation reasoning effort"
+  ],
+  "Execute": [
+    "执行默认值",
+    "Task defaults"
+  ],
+  "TaskModelLabel": [
+    "模型 (_D)",
+    "Model (_D)"
+  ],
+  "TaskModel": [
+    "执行模型",
+    "Task model"
+  ],
+  "TaskEffortLabel": [
+    "推理强度 (_I)",
+    "Reasoning effort (_I)"
+  ],
+  "TaskEffort": [
+    "执行推理强度",
+    "Task reasoning effort"
+  ],
+  "Preview": [
+    "保存后的选择",
+    "After saving"
+  ],
+  "Roles": [
+    "角色模型",
+    "Models by role"
+  ],
+  "RoleHint": [
+    "咨询顾问跟随咨询默认值，其余可选角色跟随执行默认值。",
+    "Advisor uses consultation defaults. Other adjustable roles use task defaults."
+  ],
+  "Auto": [
+    "启用自动执行",
+    "Enable automatic delegation"
+  ],
+  "AutoHint": [
+    "自动执行仍受角色、额度和任务授权限制。",
+    "Role settings, quota limits and task approvals still apply."
+  ],
+  "Quota": [
+    "启用双配额调度",
+    "Route by both subscription quotas"
+  ],
+  "QuotaHint": [
+    "仅对已选角色启用新策略。关闭调度仍保留 Gemini 预留额度。",
+    "Only selected roles use the new policy. The Gemini reserve always applies."
+  ],
+  "Reserve": [
+    "Gemini 预留比例 (_P)",
+    "Gemini reserve (_P)"
+  ],
+  "ReserveName": [
+    "Gemini 预留比例",
+    "Gemini reserve"
+  ],
+  "Policy": [
+    "分流策略与角色",
+    "Routing policy and roles"
+  ],
+  "PolicyName": [
+    "自动分流策略",
+    "Automatic routing policy"
+  ],
+  "Legacy": [
+    "原有策略 · 上限 50%",
+    "Original policy · up to 50%"
+  ],
+  "Shadow": [
+    "模拟新策略 · 实际仍按原策略分配",
+    "Simulate the new policy while keeping the original one"
+  ],
+  "Dynamic": [
+    "动态优先 · 上限 85%",
+    "Dynamic routing · up to 85%"
+  ],
+  "explorer": [
+    "检索",
+    "Search"
+  ],
+  "librarian": [
+    "整理",
+    "Organize"
+  ],
+  "tester": [
+    "测试设计",
+    "Test design"
+  ],
+  "fixer": [
+    "修改提案",
+    "Proposals"
+  ],
+  "developer": [
+    "模块开发",
+    "Development"
+  ],
+  "PolicyNote": [
+    "0.2.1 仅支持只读任务。未选择的角色保持原有策略。",
+    "Version 0.2.1 is read-only. Unselected roles keep their original policy."
+  ],
+  "Provider": [
+    "第三方模型",
+    "Third-party model"
+  ],
+  "ProviderNote": [
+    "Claude 由第三方提供。每项任务仍需确认提供方与资料授权。",
+    "Claude is a third-party model. Confirm the provider and approved data for each task."
+  ],
+  "ConfirmConsult": [
+    "确认将此模型设为新咨询的默认模型",
+    "Use this model for new consultations"
+  ],
+  "ConfirmTask": [
+    "确认将此模型设为新的执行默认模型",
+    "Use this model for new tasks"
+  ],
+  "Title": [
+    "Antigravity 任务设置",
+    "Antigravity task settings"
+  ],
+  "Scope": [
+    "仅对新任务生效。保存后请重新连接插件。",
+    "Applies to new tasks. Reconnect after saving."
+  ],
+  "Language": [
+    "界面语言",
+    "Language"
+  ],
+  "advisor": [
+    "咨询顾问",
+    "Advisor"
+  ],
+  "editor": [
+    "公开编辑",
+    "Public editor"
+  ],
+  "model": [
+    "模型",
+    "model"
+  ],
+  "effort": [
+    "推理强度",
+    "reasoning effort"
+  ],
+  "inherit": [
+    "跟随默认值",
+    "Use default"
+  ],
+  "low": [
+    "低",
+    "Low"
+  ],
+  "medium": [
+    "中",
+    "Medium"
+  ],
+  "high": [
+    "高",
+    "High"
+  ],
+  "xhigh": [
+    "超高",
+    "Extra"
+  ],
+  "Restricted": [
+    "受限",
+    "Limited"
+  ],
+  "FixerNote": [
+    "受限 · 跟随执行默认值 ",
+    "Limited · task default "
+  ],
+  "DeveloperNote": [
+    "受限 · 此版本未启用模块开发",
+    "Limited · unavailable in this version"
+  ],
+  "EditorNote": [
+    "受限 · 仅公开短稿，跟随咨询默认值 ",
+    "Limited · public briefs only, using "
+  ],
+  "EditorOff": [
+    "受限 · 选择 Neon 作为咨询默认值后可编辑公开短稿",
+    "Limited · set Neon as the consultation default for public briefs"
+  ],
+  "MissingChoice": [
+    "请选择可用的模型和推理强度",
+    "Select an available model and reasoning effort."
+  ],
+  "ConfirmFirst": [
+    "请先确认所选第三方模型，再保存。",
+    "Confirm the selected third-party model before saving."
+  ],
+  "Fallback": [
+    "当前配置中的选项已经不可用。这里显示默认值，保存后生效。",
+    "A saved option is unavailable. The defaults shown here apply only after you save."
+  ]
+}

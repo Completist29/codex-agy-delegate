@@ -1,0 +1,17 @@
+node_modules/
+*.log
+*.sqlite*
+*.dpapi
+.env*
+*.zip
+*.tmp
+*.pem
+*.key
+*.pfx
+.DS_Store
+*.local.json
+**/.codex/
+**/.antigravity/
+**/personal-workspaces/
+**/verification-approvals/
+**/verification-output/

@@ -1,0 +1,21 @@
+{
+  "name": "agy-community",
+  "interface": {
+    "displayName": "AGY Community"
+  },
+  "plugins": [
+    {
+      "name": "agy-delegate",
+      "description": "在 Windows 上咨询 AGY、检索获准文件并获取只读提案。Ask AGY for advice, search approved files and review suggested changes.",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agy-delegate"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Coding"
+    }
+  ]
+}
